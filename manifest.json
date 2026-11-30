@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "boxroom-room-size",
+  "name": "BOXROOM Room Size",
+  "version": "0.2.6",
+  "author": "MidgetBrony",
+  "description": "Choose a custom plot size when creating a BOXROOM room, or resize an existing room with checks that protect placed objects and room tiles.",
+  "repository": "https://github.com/MidgetBrony/Boxroom-Room-Size",
+  "requirements": {
+    "melonLoader": "0.7.0"
+  },
+  "dependencies": [
+    {
+      "manifest": "https://raw.githubusercontent.com/MidgetBrony/ModsPanel/master/manifest.json",
+      "minimumVersion": "2.7.8",
+      "required": true
+    }
+  ],
+  "release": {
+    "provider": "github",
+    "asset": "BOXROOM-Room-Size-0.2.6.zip",
+    "checksumAsset": "SHA256SUMS.txt",
+    "destination": "Mods"
+  }
+}
