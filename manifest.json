@@ -18,7 +18,7 @@
   ],
   "release": {
     "provider": "github",
-    "asset": "BOXROOM-Room-Size-0.2.6.zip",
+    "asset": "BOXROOM-Room-Size-*.zip",
     "checksumAsset": "SHA256SUMS.txt",
     "destination": "Mods"
   }

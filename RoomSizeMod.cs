@@ -1,7 +1,7 @@
 using MelonLoader;
 using ModsPanel;
 
-[assembly: MelonInfo(typeof(Boxroom.RoomSize.RoomSizeMod), "BOXROOM Room Size", "0.2.6", "MidgetBrony")]
+[assembly: MelonInfo(typeof(Boxroom.RoomSize.RoomSizeMod), "BOXROOM Room Size", "0.2.7", "MidgetBrony")]
 [assembly: MelonGame("NestedLoop", "BOXROOM")]
 [assembly: MelonAdditionalDependencies("ModsPanel")]
 
@@ -16,7 +16,6 @@ public sealed class RoomSizeMod : MelonMod
         ModsPanelApi.RegisterSection(Id, "Room Size")
             .Clear()
             .AddButton("resize", "Current room plot", "Resize", ShowResizeMenu);
-        LoggerInstance.Msg("Room Size initialized.");
     }
 
     private static void ShowResizeMenu()

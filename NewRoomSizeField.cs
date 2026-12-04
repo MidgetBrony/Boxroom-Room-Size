@@ -84,7 +84,6 @@ internal static class NewRoomSizeField
         LinkVertical(name, name.FindSelectableOnUp(), input);
         LinkVertical(create, input, create.FindSelectableOnDown());
         LinkVertical(input, name, create);
-        MelonLogger.Msg("[Room Size] Added the plot size field to Name Your Room.");
         return input;
     }
 

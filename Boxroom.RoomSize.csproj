@@ -4,7 +4,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>Boxroom_RoomSize</AssemblyName>
     <RootNamespace>Boxroom.RoomSize</RootNamespace>
-    <Version>0.2.6</Version>
+    <Version>0.2.7</Version>
     <GamePath Condition="'$(GamePath)' == ''">$(BOXROOM_GAME_PATH)</GamePath>
     <ManagedPath>$(GamePath)/BOXROOM_Data/Managed</ManagedPath>
   </PropertyGroup>

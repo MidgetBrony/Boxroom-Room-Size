@@ -230,7 +230,6 @@ internal static class RoomGridInitialization
         if (RoomLayout.IsSupported(savedLayout) && savedLayout.GetLength(0) != __instance.Size)
         {
             __instance.Size = savedLayout.GetLength(0);
-            MelonLogger.Msg($"[Room Size] Loaded a {__instance.Size} × {__instance.Size} plot.");
         }
     }
 }
